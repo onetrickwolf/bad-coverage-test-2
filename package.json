@@ -1,0 +1,21 @@
+{
+  "name": "onetrickwolf-vs-kraken",
+  "version": "1.0.0",
+  "description": "An epic tale of one wolf's battle against the mighty kraken",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": ["wolf", "kraken", "epic", "battle"],
+  "author": "onetrickwolf",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.3.3"
+  }
+}
